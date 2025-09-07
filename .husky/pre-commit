@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Run any pre-commit checks here
+# Example: npm run lint
+# Example: npm test
+echo "Pre-commit hook executed successfully"
